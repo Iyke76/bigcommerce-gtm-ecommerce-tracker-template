@@ -1,0 +1,5 @@
+homepage: "https://iyrexmedia.com/gtm-form-listeners/bigcommerce-ecommerce/"
+documentation: "https://iyrexmedia.com/bigcommerce-ga4-ecommerce-tracking-gtm/"
+versions:
+  - sha: da86948216b5d61eb50906696524dfe42fe1d0be
+    changeNotes: Initial release. Loads the BigCommerce GA4 ecommerce tracker v1.0.0 (GA4 ecommerce events from view_item to purchase, with optional Enhanced Conversions data).
